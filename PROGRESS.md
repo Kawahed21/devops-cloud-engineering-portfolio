@@ -1,6 +1,6 @@
 # Portfolio Implementation Progress
 
-Last updated: 2026-11-27
+Last updated: 2026-12-04
 
 This tracker distinguishes committed implementation from validation actually executed. The latest full GitHub Actions validation run **46014557514** completed successfully for commit **aa4dbd9fd3321571d2c1d213c3b94ed8feeb8257**. No AWS or Azure resources have been provisioned.
 
@@ -18,6 +18,10 @@ This tracker distinguishes committed implementation from validation actually exe
 | 08 | RAG knowledge assistant | Chunking, embedding/generator protocols, cosine retrieval, top-k context, source attribution and OpenAI adapters | **6 pytest tests passed**, including mocked embedding/generation API calls. The index remains in-memory; no persistent vector database or retrieval evaluation suite yet. |
 | 09 | AWS serverless platform | API Gateway HTTP API, Lambda, DynamoDB, private VPC subnets, DynamoDB/Logs/X-Ray endpoints, KMS, VPC Flow Logs, X-Ray, concurrency limit, SQS DLQ and IAM authorization on explicit GET/POST routes | **5 Lambda handler tests passed**. Terraform fmt/init/validate passed and Checkov passed. No AWS plan/apply or deployment. |
 | 10 | Azure Container Apps platform | Resource group, Log Analytics, Container Apps environment/app, ingress and bounded scaling via Terraform | Terraform fmt/init/validate passed. No Azure plan/apply or live endpoint test. |
+
+## CI trigger hardening (2026-12-04)
+
+Commit `21e56f7425fd3621e4efaa8cbe7b38e8cf51bc2f` updates `.github/workflows/final-validation.yml` so the full validation suite runs on pull requests targeting `main` and pushes to `main` when any of the six core portfolio projects (01-06) or the validation workflow changes. This closes the previous gap where core-project changes outside the Sentinel lab did not automatically trigger the full suite. The commit was pushed to `main` and the workflow file was fetched back from GitHub for verification. At the time this tracker was updated, no workflow run had yet been returned for this commit; therefore no new test result is claimed.
 
 ## Latest full validation evidence
 
