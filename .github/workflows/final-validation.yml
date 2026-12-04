@@ -2,10 +2,26 @@ name: Final Portfolio Validation
 
 on:
   workflow_dispatch:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'projects/01-terraform-aws-foundation/**'
+      - 'projects/02-containerized-microservice/**'
+      - 'projects/03-kubernetes-helm-platform/**'
+      - 'projects/04-devsecops-pipeline/**'
+      - 'projects/05-observability-stack/**'
+      - 'projects/06-azure-sentinel-detection-lab/**'
+      - '.github/workflows/final-validation.yml'
   push:
     branches:
       - main
     paths:
+      - 'projects/01-terraform-aws-foundation/**'
+      - 'projects/02-containerized-microservice/**'
+      - 'projects/03-kubernetes-helm-platform/**'
+      - 'projects/04-devsecops-pipeline/**'
+      - 'projects/05-observability-stack/**'
       - 'projects/06-azure-sentinel-detection-lab/**'
       - '.github/workflows/final-validation.yml'
 
