@@ -77,3 +77,13 @@ MIT. See [LICENSE](LICENSE).
 - **Project source:** [projects/](projects/)
 
 The case studies describe production experience documented in the current resume. The numbered repository projects are reproducible portfolio labs and are labelled separately; do not interpret them as customer production deployments.
+
+
+## Website and recruiter entry points
+
+- [Live portfolio](https://kawahed21.github.io/devops-cloud-engineering-portfolio/)
+- [Web resume](https://kawahed21.github.io/devops-cloud-engineering-portfolio/resume.html) — use **Print / Save as PDF** in the page toolbar.
+- [Production case studies](https://kawahed21.github.io/devops-cloud-engineering-portfolio/case-studies.html) — anonymised architecture and delivery narratives.
+- [All ten project labs](https://kawahed21.github.io/devops-cloud-engineering-portfolio/projects.html)
+
+The homepage labels customer production experience separately from portfolio labs. Metrics and project scope are taken from the resume and repository tracker; unprovisioned cloud labs are not presented as live deployments.
