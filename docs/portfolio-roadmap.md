@@ -1,54 +1,43 @@
-# Portfolio Roadmap
+# Professional Portfolio Roadmap
 
-## Delivery phases
+## Positioning
 
-### Phase 1: Infrastructure as Code
-- Define a VPC, public and private subnets across two Availability Zones.
-- Add Internet Gateway, route tables and NAT egress.
-- Parameterize CIDRs, region, environment and availability zones.
-- Review the plan before apply; destroy lab resources after validation.
+Present the portfolio as the work of a Senior DevOps / Platform Engineer who designs, automates, secures and operates cloud platforms. Prioritise production engineering experience, measurable outcomes and architecture-led case studies over tutorial-style project counts.
 
-### Phase 2: Application container
-- Implement a minimal HTTP API with a health endpoint.
-- Add unit tests and a deterministic Docker build.
-- Run tests before building/publishing an image.
-- Add image tagging by commit SHA; avoid relying only on `latest`.
+## Priority 1: Production case studies
 
-### Phase 3: Kubernetes packaging
-- Package the application with Helm.
-- Configure replicas, probes, requests/limits and service exposure.
-- Validate install, upgrade, rollback and uninstall on a local cluster.
+Maintain three to five strong case studies based on documented professional experience. Each case study should explain:
 
-### Phase 4: Secure delivery
-- Scan source secrets, dependencies, container image and IaC.
-- Make findings visible in CI and document accepted exceptions.
-- Pin third-party actions to reviewed versions or immutable SHAs.
+- Business and operational context.
+- Architecture and system boundaries.
+- Personal responsibilities and engineering decisions.
+- Delivery, migration or incident-management approach.
+- Security, reliability and rollback controls.
+- Measurable outcomes and validation evidence.
+- Constraints, trade-offs and lessons learned.
 
-### Phase 5: Observability
-- Expose application metrics.
-- Scrape metrics with Prometheus.
-- Visualize service health and latency in Grafana.
-- Route actionable alerts through Alertmanager.
+Keep customer names, credentials, account identifiers, internal URLs and sensitive architecture details private.
 
-### Phase 6: Cloud security analytics
-- Learn Sentinel tables and KQL using synthetic events.
-- Build detections with clear intent, entity mapping and severity.
-- Test queries against sample data before enabling production rules.
+## Priority 2: Evidence quality
 
-## Evidence to add after each lab
-- Architecture diagram and deployment topology.
-- Sanitized command output and test reports.
-- Screenshots of dashboards or successful deployments.
-- Cost estimate and cleanup evidence.
-- Known limitations and follow-up improvements.
+- Verify every metric against the current resume or supporting evidence.
+- Distinguish completed outcomes from potential savings or estimates.
+- Label conceptual diagrams as conceptual.
+- Do not claim cloud resources are deployed unless deployment evidence exists.
+- Keep production experience distinct from personal or experimental implementation work.
 
-Do not claim a project is deployed or production-ready until the implementation has been executed, tested and reviewed.
+## Priority 3: Recruiter experience
 
+- Keep the homepage concise and focused on role, core expertise and measurable impact.
+- Make the resume, LinkedIn and contact details easy to find.
+- Use case studies to demonstrate depth rather than displaying a large catalogue of unrelated projects.
+- Keep navigation, metadata, keyboard accessibility and mobile layout consistent.
+- Recheck all public links and the deployed site after every release.
 
-## Public portfolio presentation
+## Priority 4: Technical credibility
 
-- Keep production case studies distinct from reproducible portfolio labs.
-- Link impact metrics to the supporting case study and label estimates or potential savings precisely.
-- Include architecture diagrams, delivery decisions, validation evidence and limitations.
-- Keep the web resume printable and verify it against the current source resume before publishing changes.
-- Maintain canonical metadata, social preview metadata, sitemap, robots policy, keyboard focus styles and reduced-motion support.
+Show depth in AWS/Azure architecture, Terraform, CI/CD, container platforms, database operations, cloud security, observability, incident response and cost optimisation. Explain trade-offs and operational ownership rather than listing tools without context.
+
+## Publishing standard
+
+Only publish claims that can be defended in a technical interview. Never describe a personal exercise, local test or unprovisioned Terraform configuration as a production deployment.
