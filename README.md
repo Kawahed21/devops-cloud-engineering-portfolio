@@ -67,3 +67,13 @@ This portfolio demonstrates practical DevOps and cloud engineering patterns rele
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+
+## Public portfolio website
+
+- **Live site:** https://kawahed21.github.io/devops-cloud-engineering-portfolio/
+- **Detailed case studies:** [case-studies.html](case-studies.html)
+- **Web resume (print / save as PDF):** [resume.html](resume.html)
+- **Project source:** [projects/](projects/)
+
+The case studies describe production experience documented in the current resume. The numbered repository projects are reproducible portfolio labs and are labelled separately; do not interpret them as customer production deployments.
