@@ -43,3 +43,12 @@
 - Known limitations and follow-up improvements.
 
 Do not claim a project is deployed or production-ready until the implementation has been executed, tested and reviewed.
+
+
+## Public portfolio presentation
+
+- Keep production case studies distinct from reproducible portfolio labs.
+- Link impact metrics to the supporting case study and label estimates or potential savings precisely.
+- Include architecture diagrams, delivery decisions, validation evidence and limitations.
+- Keep the web resume printable and verify it against the current source resume before publishing changes.
+- Maintain canonical metadata, social preview metadata, sitemap, robots policy, keyboard focus styles and reduced-motion support.
