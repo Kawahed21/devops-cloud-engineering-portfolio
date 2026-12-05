@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kawahed21.github.io/devops-cloud-engineering-portfolio/sitemap.xml
