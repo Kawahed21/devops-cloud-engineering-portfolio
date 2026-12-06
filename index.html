@@ -84,6 +84,31 @@ footer{border-top-color:#26384e}
   .architecture-head{align-items:flex-start;flex-direction:column}
 }
 
+
+/* Architecture panel: prevent intrinsic-width overflow on narrow screens */
+.hero,.hero>div,.terminal,.termbody,.architecture{min-width:0;max-width:100%}
+.termbody{overflow-wrap:anywhere;word-break:break-word}
+.architecture{width:100%;box-sizing:border-box;overflow:hidden}
+.architecture-head{min-width:0;flex-wrap:wrap;overflow-wrap:anywhere}
+.architecture-head span{min-width:0}
+.architecture-flow{min-width:0}
+.arch-node{min-width:0;overflow-wrap:anywhere}
+.arch-node strong,.arch-node small{overflow-wrap:anywhere;word-break:break-word}
+.arch-foot{min-width:0;overflow-wrap:anywhere}
+@media(max-width:900px){
+ .architecture-flow{display:flex;flex-direction:column;align-items:stretch;gap:7px}
+ .arch-node{width:100%;padding:11px 12px}
+ .arch-arrow{transform:rotate(90deg);text-align:center;line-height:1;font-size:16px}
+ .arch-foot{display:grid;grid-template-columns:1fr;gap:5px}
+}
+@media(max-width:560px){
+ .architecture{padding:12px}
+ .architecture-head{font-size:9px;line-height:1.6}
+ .arch-node strong{font-size:12px}
+ .arch-node small{font-size:10px}
+ .termbody{padding:18px 14px;font-size:11px}
+}
+
 </style>
 </head>
 <body>
