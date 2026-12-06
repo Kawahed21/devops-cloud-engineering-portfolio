@@ -76,3 +76,13 @@ The local tests use synthetic identities under `example.invalid` and RFC 5737 do
 ## Environment and cost guardrails
 
 The local execution container has Python 3.13.5 and pytest 9.0.2, but does not include Terraform, Helm or Docker. The new Sentinel suite was run locally; the full cross-project validation was run in GitHub Actions using Python 3.12 and the pinned tool versions. No billable AWS or Azure resources were created. NAT Gateways, KMS keys, CloudWatch ingestion/retention, DynamoDB, Log Analytics and Container Apps can incur charges. Cloud apply/deploy operations require explicit approval and cost review. Never commit credentials, tokens, Terraform state, kubeconfigs or customer data.
+
+
+## 2026-12-06 — Homepage architecture layout correction
+
+- Inspected the current `main` history, repository tree, open issues (none), and latest GitHub Pages workflow before editing. Latest pre-change commit was `ee5527a03ef7a465bd8ad3502d2828472673fdf7`; its Pages workflow run #10 completed successfully.
+- Corrected the hero composition: the simplified architecture flow had been nested inside the terminal card, coupling two independent visual elements and contributing to narrow-screen layout pressure. It now renders as a separate, full-width companion immediately below the hero.
+- Kept the diagram explicitly labelled as a simplified platform architecture; it is a conceptual summary, not a claim that every listed service participates in one deployed workload.
+- Validation performed in this run: inspected the exact current HTML and performed guarded string-structure checks before committing. No browser/device screenshot test, Lighthouse audit, or full local build was run in this environment.
+- Commit: `16442c1a8cd7fb1aaf558d777a998a561aa36718`.
+- Pending: verify the new Pages workflow result and public URL after deployment; test at actual mobile/tablet viewports. No cloud resources were provisioned.
