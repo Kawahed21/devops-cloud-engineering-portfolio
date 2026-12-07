@@ -5,6 +5,11 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'projects.html'
+      - 'project-pages/**'
+      - 'case-studies.html'
+      - 'resume.html'
+      - 'favicon.svg'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
