@@ -86,3 +86,14 @@ The local execution container has Python 3.13.5 and pytest 9.0.2, but does not i
 - Validation performed in this run: inspected the exact current HTML and performed guarded string-structure checks before committing. No browser/device screenshot test, Lighthouse audit, or full local build was run in this environment.
 - Commit: `16442c1a8cd7fb1aaf558d777a998a561aa36718`.
 - Pending: verify the new Pages workflow result and public URL after deployment; test at actual mobile/tablet viewports. No cloud resources were provisioned.
+
+
+## 2026-12-07 — Visual project catalogue and detail pages
+
+- Inspected latest main commits (HEAD before this increment: `11db7b1b5beed698b8b14f98c21ec8f8199b7463`), open issues (none), repository tree and recent Actions runs before editing.
+- Added `projects.html`, a responsive catalogue for the six core engineering labs, plus six standalone detail pages under `project-pages/`. Each page includes a clearly labelled conceptual flow, verified implementation summary, reproducible commands, source/README links and explicit validation/cloud limitations.
+- Updated homepage navigation and hero CTA to expose the project catalogue.
+- Updated Pages workflow path filters so catalogue/detail page changes trigger deployment; previously the workflow only watched `index.html` and itself.
+- Existing Pages workflow run `47656176034` succeeded for commit `16442c1a8cd7fb1aaf558d777a998a561aa36718`. That confirms the prior deployment workflow, not these newly added pages.
+- No local browser/Lighthouse/device rendering test was available in this run. New HTML was generated from the six project READMEs inspected in this run; CI must validate publication after the workflow change.
+- No cloud resources provisioned. The latest full project validation remains run `47353525202` (success) for commit `21e56f7425fd3621e4efaa8cbe7b38e8cf51bc2f`; it predates this website-only increment.
