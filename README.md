@@ -21,7 +21,7 @@ The public experience timeline intentionally presents these two companies only a
 - **LinkedIn:** https://www.linkedin.com/in/abdul-wahed-khan-20037824a
 - **GitHub:** https://github.com/Kawahed21
 
-## Production projects documented
+## Hands-on project labs\n\n- [Visual project catalogue](https://kawahed21.github.io/devops-cloud-engineering-portfolio/projects.html)\n- [AWS Terraform Foundation](project-pages/aws-terraform-foundation.html)\n- [Python FastAPI Microservice](project-pages/fastapi-container.html)\n- [Kubernetes Helm Platform](project-pages/kubernetes-helm.html)\n- [DevSecOps CI Pipeline](project-pages/devsecops-pipeline.html)\n- [Prometheus & Grafana Observability](project-pages/prometheus-grafana.html)\n- [Azure Sentinel Detection Lab](project-pages/azure-sentinel-kql.html)\n\n## Production projects documented
 
 The case-study page covers the projects and major initiatives from Aecor Digital and XcelTec Interactive:
 
