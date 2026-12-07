@@ -9,6 +9,7 @@ on:
       - 'project-pages/**'
       - 'case-studies.html'
       - 'resume.html'
+      - 'sitemap.xml'
       - 'favicon.svg'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
